@@ -1,0 +1,54 @@
+{
+  "name": "lumi-x402-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing free teasers and x402 payment metadata for six live Lumi APIs on Base USDC.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "lumi-x402-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "test": "npm run build && tsx --test tests/e2e-stdio.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "usdc",
+    "base",
+    "payai"
+  ],
+  "author": "Julio Souza",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juliosouza90007-droid/lumi-x402-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juliosouza90007-droid/lumi-x402-mcp/issues"
+  },
+  "homepage": "https://github.com/juliosouza90007-droid/lumi-x402-mcp#readme"
+}

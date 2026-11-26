@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.juliosouza90007-droid/lumi-x402-mcp",
+  "description": "Free teasers and x402 payment metadata for six live Base USDC APIs.",
+  "title": "Lumi x402 APIs",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "lumi-x402-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/juliosouza90007-droid/lumi-x402-mcp",
+    "source": "github"
+  }
+}
